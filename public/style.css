@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    background: #3e2723;
+    color: white;
+    padding: 15px 30px;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* Hero FIXED */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    background: rgba(164, 167, 160, 0.5);
+    padding: 20px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* GRID FIX */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #3e2723;
+    color: white;
+    border: none;
+}
+
+/* Form */
+form input {
+    width: 60%;
+    margin: 10px;
+    padding: 10px;
+}
+
+footer {
+    background: #3e2723;
+    color: white;
+    padding: 15px;
+}
+
+/* RESPONSIVE FIX */
+@media(max-width: 768px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 500px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Booking Container */
+.booking-container {
+    max-width: 400px;
+    margin: auto;
+    background: rgb(215, 208, 208);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.booking-container input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+/* Big Black Button */
+.book-btn {
+    width: 100%;
+    padding: 12px;
+    background: black;
+    color: white;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+.book-btn:hover {
+    background: #333;
+}
+
+/* Cart Section */
+.cart-box {
+    max-width: 500px;
+    margin: auto;
+    background: rgb(215, 208, 208);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#cartItems {
+    list-style: none;
+    padding: 0;
+}
+
+#cartItems li {
+    padding: 8px;
+    border-bottom: 1px solid #eac1c1;
+    display: flex;
+    justify-content: space-between;
+}
